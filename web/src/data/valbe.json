@@ -1,8 +1,8 @@
 {
-  "sincronizadoEn": "2026-11-13T17:45:59.725Z",
+  "sincronizadoEn": "2026-11-14T16:36:53.390Z",
   "equipo": "Nespresso FC",
   "fuente": "https://complejovalbe.netlify.app (cache de https://fuchibol-fi0t.onrender.com)",
-  "fuenteGeneradaEn": "2026-11-13T16:59:34.687Z",
+  "fuenteGeneradaEn": "2026-11-13T23:48:11.699Z",
   "edicionActual": "Edicion6",
   "ediciones": {
     "Edicion6": {
@@ -24,7 +24,7 @@
         "gf": 25,
         "gc": 32,
         "puntos": 12,
-        "amarillas": 3,
+        "amarillas": 4,
         "rojas": 0
       },
       "proximo": {
@@ -200,35 +200,35 @@
       "jugadores": {
         "kerk": {
           "apiId": 457,
-          "pj": 7,
-          "goles": 7,
+          "pj": 8,
+          "goles": 8,
           "amarillas": 0,
           "rojas": 0
         },
         "pinotti": {
           "apiId": 456,
-          "pj": 8,
-          "goles": 3,
+          "pj": 9,
+          "goles": 4,
           "amarillas": 0,
           "rojas": 0
         },
         "romero": {
           "apiId": 458,
-          "pj": 9,
+          "pj": 10,
           "goles": 6,
           "amarillas": 0,
           "rojas": 0
         },
         "genero": {
           "apiId": 468,
-          "pj": 7,
-          "goles": 1,
+          "pj": 8,
+          "goles": 2,
           "amarillas": 2,
           "rojas": 0
         },
         "fabbro": {
           "apiId": 465,
-          "pj": 5,
+          "pj": 6,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -242,14 +242,14 @@
         },
         "suarez": {
           "apiId": 460,
-          "pj": 9,
-          "goles": 0,
+          "pj": 10,
+          "goles": 1,
           "amarillas": 0,
           "rojas": 0
         },
         "fregona": {
           "apiId": 469,
-          "pj": 9,
+          "pj": 10,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -270,9 +270,9 @@
         },
         "marantelli": {
           "apiId": 467,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
-          "amarillas": 1,
+          "amarillas": 2,
           "rojas": 0
         },
         "acuna": {
@@ -284,21 +284,21 @@
         },
         "franchino": {
           "apiId": 466,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
         },
         "driussi": {
           "apiId": 464,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
         },
         "palacios": {
           "apiId": 463,
-          "pj": 5,
+          "pj": 6,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -575,8 +575,8 @@
   "jugadores": {
     "kerk": {
       "current": {
-        "pj": 7,
-        "goles": 7,
+        "pj": 8,
+        "goles": 8,
         "amarillas": 0
       },
       "past": {
@@ -587,8 +587,8 @@
     },
     "pinotti": {
       "current": {
-        "pj": 8,
-        "goles": 3,
+        "pj": 9,
+        "goles": 4,
         "amarillas": 0
       },
       "past": {
@@ -599,7 +599,7 @@
     },
     "romero": {
       "current": {
-        "pj": 9,
+        "pj": 10,
         "goles": 6,
         "amarillas": 0
       },
@@ -611,8 +611,8 @@
     },
     "genero": {
       "current": {
-        "pj": 7,
-        "goles": 1,
+        "pj": 8,
+        "goles": 2,
         "amarillas": 2
       },
       "past": {
@@ -623,7 +623,7 @@
     },
     "fabbro": {
       "current": {
-        "pj": 5,
+        "pj": 6,
         "goles": 1,
         "amarillas": 0
       },
@@ -647,8 +647,8 @@
     },
     "suarez": {
       "current": {
-        "pj": 9,
-        "goles": 0,
+        "pj": 10,
+        "goles": 1,
         "amarillas": 0
       },
       "past": {
@@ -659,7 +659,7 @@
     },
     "fregona": {
       "current": {
-        "pj": 9,
+        "pj": 10,
         "goles": 1,
         "amarillas": 0
       },
@@ -695,9 +695,9 @@
     },
     "marantelli": {
       "current": {
-        "pj": 6,
+        "pj": 7,
         "goles": 0,
-        "amarillas": 1
+        "amarillas": 2
       },
       "past": null
     },
@@ -715,7 +715,7 @@
     },
     "franchino": {
       "current": {
-        "pj": 6,
+        "pj": 7,
         "goles": 0,
         "amarillas": 0
       },
@@ -727,7 +727,7 @@
     },
     "driussi": {
       "current": {
-        "pj": 6,
+        "pj": 7,
         "goles": 0,
         "amarillas": 0
       },
@@ -739,7 +739,7 @@
     },
     "palacios": {
       "current": {
-        "pj": 5,
+        "pj": 6,
         "goles": 0,
         "amarillas": 0
       },
