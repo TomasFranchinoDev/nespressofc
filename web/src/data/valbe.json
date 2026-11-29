@@ -1,8 +1,8 @@
 {
-  "sincronizadoEn": "2026-11-20T18:36:49.818Z",
+  "sincronizadoEn": "2026-11-29T18:42:03.061Z",
   "equipo": "Nespresso FC",
   "fuente": "https://complejovalbe.netlify.app (cache de https://fuchibol-fi0t.onrender.com)",
-  "fuenteGeneradaEn": "2026-11-20T03:47:11.084Z",
+  "fuenteGeneradaEn": "2026-11-29T16:17:00.100Z",
   "edicionActual": "Edicion6",
   "ediciones": {
     "Edicion6": {
@@ -27,7 +27,20 @@
         "amarillas": 6,
         "rojas": 0
       },
-      "proximo": null,
+      "proximo": {
+        "id": 477,
+        "fecha": "Octavos Oro",
+        "copa": "CopaOro",
+        "fechaHora": "2026-12-04T22:00",
+        "cancha": "Cancha 1",
+        "condicion": "visitante",
+        "rival": "Chicote",
+        "golesFavor": null,
+        "golesContra": null,
+        "penales": null,
+        "jugado": false,
+        "resultado": null
+      },
       "partidos": [
         {
           "id": 27,
@@ -182,6 +195,20 @@
           "penales": null,
           "jugado": true,
           "resultado": "G"
+        },
+        {
+          "id": 477,
+          "fecha": "Octavos Oro",
+          "copa": "CopaOro",
+          "fechaHora": "2026-12-04T22:00",
+          "cancha": "Cancha 1",
+          "condicion": "visitante",
+          "rival": "Chicote",
+          "golesFavor": null,
+          "golesContra": null,
+          "penales": null,
+          "jugado": false,
+          "resultado": null
         }
       ],
       "jugadores": {
